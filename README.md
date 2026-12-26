@@ -18,7 +18,7 @@ medium-low — instead of racing to melt 80g of fontina and cheddar through
 python3 main.py
 ```
 
-This writes the one-line recipe (196 characters, no trailing newline) to
+This writes the one-line recipe (195 characters, no trailing newline) to
 `/output/entry.txt`.
 
 ## License
